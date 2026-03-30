@@ -1,0 +1,10 @@
+<form class="form" [formGroup]="form()" (submit)="addMessage()">
+  <textarea
+    #textarea
+    class="text-area"
+    matInput
+    formControlName="inputValue"
+    (keydown.enter)="onEnter($event)"
+  ></textarea>
+  <button class="submit-button" type="submit"><mat-icon>send</mat-icon></button>
+</form>

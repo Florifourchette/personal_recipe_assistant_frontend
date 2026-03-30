@@ -1,0 +1,29 @@
+@use "@angular/material" as mat;
+@use "sass:map";
+
+html,
+body {
+  margin: 0;
+}
+
+.main {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.base-layout-right-panel {
+  display: flex;
+  flex-flow: column;
+  justify-content: end;
+  padding: 15px;
+  flex: 3 1 0;
+}
+
+.base-layout-left-panel {
+  padding: 15px;
+  flex: 1 1 0;
+  color: map.get(mat.$rose-palette, 95);
+  background-color: map.get(mat.$rose-palette, 10);
+}

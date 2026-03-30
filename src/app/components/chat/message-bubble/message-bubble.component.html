@@ -1,0 +1,5 @@
+@for (message of messages(); track $index) {
+  <p class="chat-bubble {{ message.origin === 'api' ? 'api' : 'user' }}">
+    {{ message.content }}
+  </p>
+}

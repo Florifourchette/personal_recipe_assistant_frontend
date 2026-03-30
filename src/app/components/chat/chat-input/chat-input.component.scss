@@ -1,0 +1,43 @@
+@use "@angular/material" as mat;
+@use "sass:map";
+
+.form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.submit-button {
+  background-color: transparent;
+  border: none;
+  color: map.get(mat.$rose-palette, 10);
+  .mat-icon {
+    font-size: 2.5rem;
+    height: auto;
+    width: auto;
+  }
+}
+
+.text-area {
+  resize: none;
+  width: 90%;
+  border-radius: 2rem;
+  border: solid 1px map.get(mat.$rose-palette, 10);
+  background-color: map.get(mat.$rose-palette, 90);
+  padding: 15px;
+}
+
+.text-area::-webkit-scrollbar {
+  width: 5px;
+  height: 20%;
+  background-color: transparent;
+}
+
+.text-area::-webkit-scrollbar-thumb {
+  background: map.get(mat.$rose-palette, 10);
+  border-radius: 10px;
+}
+
+.text-area::-webkit-scrollbar-track {
+  margin: 1.2rem 0;
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "invalid_choice",
+    "message": "Invalid input. Please enter 1, 2, or 3."
+  },
+  {
+    "name": "empty_input",
+    "message": "Empty input. Please enter 1, 2, or 3."
+  },
+  {
+    "name": "api_error",
+    "message": "API error occurred. Please try again later."
+  }
+]

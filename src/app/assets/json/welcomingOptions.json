@@ -1,0 +1,17 @@
+[
+  {
+    "idText": "1",
+    "content": "Suggest recipe",
+    "answer": "Sure! What ingredients do you have on hand?"
+  },
+  {
+    "idText": "2",
+    "content": "Make vegan",
+    "answer": "Sure! I'll make it vegan. Which recipe would you like to make vegan?"
+  },
+  {
+    "idText": "3",
+    "content": "Quit",
+    "answer": "Goodbye!"
+  }
+]
