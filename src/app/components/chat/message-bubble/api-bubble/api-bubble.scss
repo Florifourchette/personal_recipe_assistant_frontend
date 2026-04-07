@@ -1,0 +1,17 @@
+@use "@angular/material" as mat;
+@use "sass:map";
+
+.api {
+  color: map.get(mat.$rose-palette, 95);
+  background-color: map.get(mat.$rose-palette, 10);
+  justify-self: end;
+}
+
+.chat-bubble {
+  width: fit-content;
+  align-self: center;
+  padding: 20px;
+  border-radius: 3rem;
+  max-width: 50%;
+  border: solid red;
+}

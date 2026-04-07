@@ -1,5 +1,17 @@
 @for (message of messages(); track $index) {
-  <p class="chat-bubble {{ message.origin === 'api' ? 'api' : 'user' }}">
-    {{ message.content }}
-  </p>
+  @switch (message.origin) {
+    @case ("user") {
+      <app-user-bubble [message]="message.content"></app-user-bubble>
+    }
+
+    @case ("api") {
+      <app-api-bubble [message]="message.content"></app-api-bubble>
+    }
+
+    @case ("api_recipe") {
+      <app-api-recipe-bubble
+        [message]="message.content"
+      ></app-api-recipe-bubble>
+    }
+  }
 }

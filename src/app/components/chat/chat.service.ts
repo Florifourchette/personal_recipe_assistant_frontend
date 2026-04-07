@@ -32,10 +32,10 @@ export class ChatService {
   }
 
   private reply(content: string) {
-    this.delayMessage({ origin: 'api', content }, 1000);
+    this.delayMessage({ origin: 'api_recipe', content }, 1000);
   }
 
-  addUserMessage(message: { origin: string; content: string }) {
+  addUserMessage(message: Message) {
     this.addMessage({
       origin: message.origin,
       content: message.content || 'No message available',
@@ -45,7 +45,10 @@ export class ChatService {
       .getRecipeSuggestions(this.messages().at(-1)?.content || '')
       .subscribe({
         next: (res) => {
-          this.reply(res[0]?.name || 'No recipe suggestions available');
+          for (const message of res) {
+            this.reply(message.name);
+          }
+          // this.reply(res[0]?.name || 'No recipe suggestions available');
         },
         error: () =>
           this.reply(

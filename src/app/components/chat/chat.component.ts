@@ -1,10 +1,7 @@
 import { Component, inject, signal } from '@angular/core';
 import { MessageBubble } from './message-bubble/message-bubble.component';
 import { ChatInput } from './chat-input/chat-input.component';
-import { ChatAPIService } from './chat.api.service';
-import { ChatValidationsComponent } from './chat.validator';
 import { Message } from '../../assets/models/message.model';
-import { getError } from '../../utils/getError';
 import { ChatService } from './chat.service';
 
 @Component({
@@ -17,7 +14,7 @@ export class ChatComponent {
   chatService = inject(ChatService);
   messages = this.chatService.messages;
 
-  addUserMessage(message: { origin: string; content: string }) {
+  addUserMessage(message: Message) {
     this.chatService.addUserMessage(message);
   }
 }

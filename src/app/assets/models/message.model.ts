@@ -1,5 +1,5 @@
 export interface Message {
   id?: number;
-  origin: string;
+  origin: 'user' | 'api_recipe' | 'api';
   content: string;
 }
